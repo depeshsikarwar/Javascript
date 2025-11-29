@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: rgb(121, 85, 85);
+    height: 30vh;
+    color: aliceblue;
+    display: flex;
+    font-size: xx-large;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+header input{
+   width: 85px;
+   height: 30px;
+   border-radius: 20px;
+   border: none;
+   cursor: pointer;
+}
+header input:hover{
+    background-color: aqua;
+    font-size: large;
+}
